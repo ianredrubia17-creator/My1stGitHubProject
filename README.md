@@ -23,3 +23,5 @@ push changes, clone repositories, and pull updates.
 This activity helped me understand the basic workflow
 of using Git and GitHub.
 
+I learned how to use Git and GitHub to manage my project files. I discovered that Git helps track changes, while GitHub allows me to upload and share my projects online. I also learned how to commit, push, clone, and pull changes. This activity improved my knowledge of version control.
+
